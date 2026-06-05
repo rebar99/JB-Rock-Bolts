@@ -1,0 +1,10 @@
+{
+  "name": "jbrocks1",
+  "version": "1.0.0",
+  "description": "JB Rock Bolts application workspace",
+  "scripts": {
+    "dev": "npx concurrently \"npm run dev:frontend\" \"npm run dev:backend\"",
+    "dev:frontend": "cd JB-Rock-Bolts---frontend && npm run dev",
+    "dev:backend": "cd JB-Rock-Bolts---backend && ..\\.venv\\Scripts\\python.exe -m uvicorn app.main:app --reload --port 8000"
+  }
+}
